@@ -6,5 +6,5 @@
 
 ## API & Nested Lists
 * [Technical Foundations of Informatics](https://info201.github.io/apis.html#json)
-* [Jenny Bryan - Purr Tutoral](https://jennybc.github.io/purrr-tutorial/)
+* [Jenny Bryan - Purr Tutorial](https://jennybc.github.io/purrr-tutorial/)
 * [UVA - Using Data.gov APIs in R](https://library.virginia.edu/data/articles/using-data-gov-apis-in-r)
