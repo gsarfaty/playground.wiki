@@ -3,6 +3,8 @@
 * [R Graph Gallery](https://r-graph-gallery.com/)
 * [BBC Codebook for Graphics](https://bbc.github.io/rcookbook/#how_to_create_bbc_style_graphics)
 * [UNCHR Data Viz](https://dataviz.unhcr.org)
+* [From Data to Viz](https://www.data-to-viz.com/)
+* [Nick Martin - How To R: Visualization Distributions](https://medium.com/@nickmartin812/how-to-r-visualizing-distributions-49ea4141fb32)
 
 ## API & Nested Lists
 * [Technical Foundations of Informatics](https://info201.github.io/apis.html#json)
