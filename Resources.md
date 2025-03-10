@@ -14,3 +14,6 @@
 ## Markdown
 *  [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
 *  [Adam Pritchard - Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
+
+## GitHub Pages with Jekyll
+*  [A Step-by-Step Guide to Building Your Own Website Using Jekyll ](https://medium.com/crypticcrazeforcs/a-step-by-step-guide-to-building-your-own-website-using-jekyll-i-201ecf2b3547)
