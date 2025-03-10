@@ -10,3 +10,7 @@
 * [Technical Foundations of Informatics](https://info201.github.io/apis.html#json)
 * [Jenny Bryan - Purr Tutorial](https://jennybc.github.io/purrr-tutorial/)
 * [UVA - Using Data.gov APIs in R](https://library.virginia.edu/data/articles/using-data-gov-apis-in-r)
+
+## Markdown
+*  [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/)
+*  [Adam Pritchard - Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
